@@ -1,0 +1,1 @@
+print("novy projket pre test nahratia domacej ulohy")
